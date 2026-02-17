@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Cow Survivor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="star-field"></div>
+    <header class="title-bar">
+        <div>
+            <p class="eyebrow">Cosmic Cow Survivor</p>
+        </div>
+    </header>
+
+    <main class="arena">
+        <section class="hero-panel">
+            <div class="hero-card">
+                <img src="cow.png" alt="The cosmic cow protagonist" class="hero-image">
+                <div class="hero-meta">
+                    <h2>Protagonist: The Cow</h2>
+                    <div class="stats">
+                        <div class="stat">
+                            <span>Health</span>
+                            <strong id="health">20</strong>
+                        </div>
+                        <div class="stat" data-stat="me">
+                            <span>Me</span>
+                            <strong id="attack-me">0</strong>
+                        </div>
+                        <div class="stat" data-stat="moo">
+                            <span>Moo</span>
+                            <strong id="attack-moo">0</strong>
+                        </div>
+                        <div class="stat" data-stat="mow">
+                            <span>Mow</span>
+                            <strong id="attack-mow">0</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-log">
+                <h3>Log</h3>
+                <ul id="event-log"></ul>
+            </div>
+        </section>
+
+        <section class="play-panel">
+            <div class="enemy-panel">
+                <h3>Enemy Wave</h3>
+                <div id="enemy-grid" class="enemy-grid"></div>
+            </div>
+            <div class="section-head">
+                <h2>Play Slots</h2>
+                <p>Drag up to three cards to influence the fight.</p>
+            </div>
+            <div class="slots-control">
+                <div class="slots" id="play-slots">
+                    <div class="slot" data-slot="0">Slot 1</div>
+                    <div class="slot" data-slot="1">Slot 2</div>
+                    <div class="slot" data-slot="2">Slot 3</div>
+                </div>
+                <div class="round-panel">
+                    <div class="round-info">
+                        <span>Round</span>
+                        <strong id="round-number">1</strong>
+                    </div>
+                    <button id="resolve-round" class="primary-button">Resolve Round</button>
+                </div>
+            </div>
+
+            <div class="section-head hand-head">
+                <h2>Your Hand</h2>
+                <p>New cards appear every round.</p>
+            </div>
+            <div class="cards" id="hand"></div>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
